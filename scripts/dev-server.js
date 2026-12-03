@@ -1,9 +1,9 @@
 'use strict';
 /* Local stand-in for Vercel: serves this folder with the same clean URLs and rewrites as vercel.json,
-   and proxies /api, /uploads and /sitemap.xml to your API.  Usage: API_URL=http://localhost:3000 node scripts/dev-server.js */
+   and proxies /api, /uploads and /sitemap.xml to your API.  Usage: API_URL=https://xixbase-backend.onrender.com node scripts/dev-server.js */
 const http = require('http'), fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), PORT = Number(process.env.PORT) || 5173;
-const API = new URL(process.env.API_URL || 'http://localhost:3000');
+const API = new URL(process.env.API_URL || 'https://xixbase-backend.onrender.com');
 const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.txt': 'text/plain', '.xml': 'application/xml' };
 const REWRITE = [[/^\/services\/[^/]+$/, '/service.html'], [/^\/projects\/[^/]+$/, '/project.html'], [/^\/insights\/[^/]+$/, '/article.html']];
 
