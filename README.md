@@ -4,10 +4,10 @@ Static HTML/CSS/vanilla JS. No build step and no dependencies. Content comes fro
 
 ## Deploy on Vercel
 1. Deploy the **API first** on Render and note its URL, e.g. `https://xix-base-api.onrender.com`.
-2. Open `vercel.json` and replace `https://YOUR-API-NAME.onrender.com` in the three rewrites (`/api`, `/uploads`, `/sitemap.xml`) with your Render URL. Also set your real site URL in `robots.txt`.
+2. Open `vercel.json` and replace `https://xixbase-backend.onrender.com` in the three rewrites (`/api`, `/uploads`, `/sitemap.xml`) with your Render URL. Also set your real site URL in `robots.txt`.
 3. Push this folder to Git → Vercel → Add New Project → import it. Framework preset: **Other**. No build command, output directory = project root (leave blank).
 4. Go back to Render and set `SITE_URL` to your Vercel URL (e.g. `https://www.xixbase.com`). Add any extra preview URLs to `ALLOWED_ORIGINS`.
-5. Open `https://<your-site>/admin/` and sign in with the admin you seeded.
+5. Open `https://<your-site>/admin` and sign in with the admin you seeded.
 
 ## How the two projects connect
 Vercel **rewrites** `/api/*`, `/uploads/*` and `/sitemap.xml` to the Render API. The browser only talks to your Vercel domain, so there is no CORS and the login cookie stays first-party (it also works in Safari). Don't point the site at the `onrender.com` URL directly.
@@ -17,7 +17,7 @@ Vercel **rewrites** `/api/*`, `/uploads/*` and `/sitemap.xml` to the Render API.
 # terminal 1: the API project
 cd ../xix-base-api && npm install && npm run seed && npm run dev      # needs SITE_URL=http://localhost:5173 in its .env
 # terminal 2: this project
-API_URL=http://localhost:3000 node scripts/dev-server.js               # http://localhost:5173  (admin: /admin/)
+API_URL=http://localhost:3000 node scripts/dev-server.js               # http://localhost:5173  (admin: /admin)
 ```
 
 ## Files
