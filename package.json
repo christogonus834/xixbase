@@ -1,0 +1,11 @@
+{
+  "name": "xix-base-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "XIX BASE website + admin screen (static, deploy on Vercel)",
+  "scripts": {
+    "fetch-images": "node scripts/fetch-images.js",
+    "build:pages": "python3 scripts/build-pages.py .",
+    "dev": "node scripts/dev-server.js"
+  }
+}

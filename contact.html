@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | XIX BASE</title>
+<meta name="description" content="Discuss a project with XIX BASE. Send an enquiry about software, security, design, data, cloud or IT consulting.">
+
+<meta property="og:title" content="Contact | XIX BASE">
+<meta property="og:description" content="Discuss a project with XIX BASE. Send an enquiry about software, security, design, data, cloud or IT consulting.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E0E0F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23F47A20'/%3E%3Cpath d='M9 10h6l5 7 5-7h6L23 20l8 10h-6l-5-7-5 7H9l8-10z' fill='%23111'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero has-img dark"><img data-img="office" data-w="1600" alt="" width="1600" height="700"><div class="container"><ul class="crumbs"><li><a href="/">Home</a></li><li>Contact</li></ul><h1>Contact us</h1><p class="lead">Tell us what you're trying to achieve. We'll follow up to understand the problem before suggesting anything.</p></div></section>
+<section class="section"><div class="container split" style="align-items:start">
+ <div>
+  <span class="eyebrow">Discuss a project</span><h2>Let's start the conversation</h2>
+  <p class="lead">It takes about two minutes. Please don't include passwords, keys, network diagrams or other sensitive information.</p>
+  <ul class="contact-list" id="contact-list"></ul>
+ </div>
+ <div class="form-card">
+  <div id="form-wrap">
+   <div id="error-summary" class="summary-box" role="alert" tabindex="-1"></div>
+   <form id="enquiry-form" novalidate>
+    <div class="fields">
+     <div class="field"><label for="name">Full name <span class="req" aria-hidden="true">*</span><span class="opt"> (required)</span></label><input id="name" name="name" autocomplete="name" required aria-describedby="name-err"><span class="err" id="name-err"></span></div>
+     <div class="field"><label for="email">Work email <span class="req" aria-hidden="true">*</span><span class="opt"> (required)</span></label><input id="email" name="email" type="email" autocomplete="email" required><span class="err"></span></div>
+     <div class="field"><label for="organization">Organization <span class="opt">(optional)</span></label><input id="organization" name="organization" autocomplete="organization"><span class="err"></span></div>
+     <div class="field"><label for="phone">Phone <span class="opt">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel"><span class="err"></span></div>
+     <div class="field full"><label for="service">Service of interest <span class="req" aria-hidden="true">*</span><span class="opt"> (required)</span></label><select id="service" name="service" required></select><span class="err"></span></div>
+     <div class="field full"><label for="summary">Project / challenge summary <span class="req" aria-hidden="true">*</span><span class="opt"> (required)</span></label><textarea id="summary" name="summary" required aria-describedby="summary-help"></textarea><span class="help" id="summary-help">Share your goals and context — not secrets. 20–3,000 characters.</span><span class="err"></span></div>
+     <div class="field"><label for="budget">Budget range <span class="opt">(optional)</span></label><select id="budget"></select></div>
+     <div class="field"><label for="timeline">Desired timeline <span class="opt">(optional)</span></label><select id="timeline"></select></div>
+     <div class="field full"><label for="contact-method">Preferred contact method <span class="opt">(optional)</span></label><select id="contact-method"><option value="email" selected>Email</option><option value="phone">Phone</option><option value="either">Either</option></select></div>
+     <div class="hp" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+     <div class="field full check-field"><div class="check"><input id="privacy" type="checkbox" required><label for="privacy">I have read and acknowledge the <a href="/privacy" target="_blank" rel="noopener"><strong>Privacy Policy</strong></a>. <span class="req" aria-hidden="true">*</span></label></div><span class="err"></span></div>
+    </div>
+    <button class="btn btn-primary" id="submit" type="submit" style="margin-top:24px;width:100%"><span class="spinner" aria-hidden="true"></span><span class="label">Send enquiry</span></button>
+    <div class="alert fail" id="fail" role="alert"></div>
+   </form>
+  </div>
+  <div class="success" id="success" tabindex="-1" role="status">
+   <div class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div>
+   <h2 style="font-size:1.8rem">Your enquiry has been received</h2><p>Thank you. Keep this reference for any follow-up:</p><div class="ref" id="ref"></div>
+   <p class="note">This is a confirmation of receipt, not a promise of a response time.</p><a class="btn btn-dark" href="/">Back to home</a>
+  </div>
+ </div>
+</div></section>
+
+</main>
+<div id="site-footer"></div>
+<script src="/assets/js/config.js"></script>
+<script src="/assets/js/data.js"></script>
+<script src="/assets/js/images.js"></script>
+<script src="/assets/js/local-images.js"></script>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>
