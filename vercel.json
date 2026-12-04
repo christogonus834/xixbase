@@ -17,15 +17,15 @@
     },
     {
       "source": "/services/:slug",
-      "destination": "/service.html"
+      "destination": "/service"
     },
     {
       "source": "/projects/:slug",
-      "destination": "/project.html"
+      "destination": "/project"
     },
     {
       "source": "/insights/:slug",
-      "destination": "/article.html"
+      "destination": "/article"
     }
   ],
   "headers": [
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "source": "/admin/(.*)",
+      "source": "/admin(/.*)?",
       "headers": [
         {
           "key": "X-Robots-Tag",

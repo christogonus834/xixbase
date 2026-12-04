@@ -22,7 +22,7 @@ API_URL=http://localhost:3000 node scripts/dev-server.js               # http://
 
 ## Files
 - `*.html`, `assets/` — public pages (service/project/article pages are one template each, filled from the API by `assets/js/app.js`; `vercel.json` rewrites `/services/:slug`, `/projects/:slug`, `/insights/:slug` to them).
-- `admin/` — the admin screen (talks only to `/api/v1/admin/*`).
+- `admin.html` + `admin/` — the admin screen at `/admin` (page + its css/js; talks only to `/api/v1/admin/*`).
 - `assets/js/config.js` — fallback contact details/labels; real values come from Admin → Settings.
 - `scripts/build-pages.py` regenerates the HTML pages (or edit them directly); `scripts/fetch-images.js` downloads Unsplash photos locally (`npm run fetch-images`, optional).
 

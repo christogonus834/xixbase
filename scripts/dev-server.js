@@ -26,8 +26,8 @@ http.createServer((req, res) => {
   if (/\.html$/.test(p) && p !== '/404.html') { res.writeHead(308, { location: p.replace(/(index)?\.html$/, '').replace(/^$/, '/') + u.search }); return res.end(); }
   for (const [re, f] of REWRITE) if (re.test(p)) return send(res, path.join(ROOT, f));
   let f = path.normalize(path.join(ROOT, p)); if (!f.startsWith(ROOT) || /(^|\/)(scripts|node_modules|vercel\.json|package\.json)/.test(path.relative(ROOT, f))) return send(res, path.join(ROOT, '404.html'), 404);
-  if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
-  else if (!path.extname(f) && fs.existsSync(f + '.html')) f += '.html';
+  if (!path.extname(f) && fs.existsSync(f + '.html')) f += '.html';
+  else if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
   if (!fs.existsSync(f)) { res.writeHead(404, { 'content-type': TYPES['.html'] }); return fs.createReadStream(path.join(ROOT, '404.html')).pipe(res); }
   send(res, f);
 }).listen(PORT, () => console.log('Frontend on http://localhost:' + PORT + '  →  API ' + API.origin));
